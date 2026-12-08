@@ -355,4 +355,4 @@
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
 | 350 | Xinjiang TV 5 | IPv4 直链 | <http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0> |
 
-Updated at **Mon Dec 07 2026 14:59:12 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 08 2026 04:54:46 GMT+0000 (Coordinated Universal Time)**
